@@ -1,0 +1,9 @@
+{
+  "schemaVersion": 1,
+  "id": "doubleorkeep",
+  "version": "1.0",
+  "name": "Double or Keep",
+  "environment": "client",
+  "entrypoints": { "client": ["me.doubleorkeep.DoubleOrKeep"] },
+  "depends": { "minecraft": "26.2", "fabricloader": ">=0.19.3", "fabric-api": "*" }
+}
